@@ -37,7 +37,8 @@ Building modern, scalable and accessible digital experiences with focus on perfo
 
 ## 📫 Contact
 
-📌 LinkedIn: linkedin.com/in/fernandaosribeiro1  /  
+📌 LinkedIn: linkedin.com/in/fernandaosribeiro1
+
 📌 E-mail: fernanda.osribeiro1@gmail.com
 
 ---
